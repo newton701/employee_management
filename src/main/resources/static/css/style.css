@@ -1,43 +1,89 @@
-
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #74ebd5, #9face6);
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
     min-height: 100vh;
 }
+
 .container {
-    width: 400px;
+    width: 420px;
     margin: 80px auto;
-    padding: 25px;
+    padding: 25px 30px;
     background-color: #ffffff;
-    border-radius: 10px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
 }
 
 h2 {
     text-align: center;
+    margin-bottom: 20px;
     color: #333;
 }
 
-input, select, button {
+input, select {
     width: 100%;
     padding: 10px;
     margin: 8px 0;
-    border-radius: 5px;
+    border-radius: 6px;
     border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #667eea;
 }
 
 button {
-    background-color: #4CAF50;
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #667eea;
     color: white;
     border: none;
+    border-radius: 6px;
+    font-size: 15px;
     cursor: pointer;
+    transition: background-color 0.3s ease;
 }
 
 button:hover {
-    background-color: #45a049;
+    background-color: #5563c1;
 }
 
 .menu button {
     margin-bottom: 10px;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+}
+
+.btn-danger:hover {
+    background-color: #c0392b;
+}
+
+pre {
+    background-color: #f4f4f4;
+    padding: 10px;
+    border-radius: 6px;
+    max-height: 200px;
+    overflow: auto;
+    font-size: 13px;
+}
+
+.dashboard-title {
+    margin-bottom: 25px;
+}
+
+.section {
+    margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+        margin: 40px auto;
+    }
 }
